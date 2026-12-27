@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MindLoop</string>
+    <string name="accessibility_description">Detects app switches using app package names and timing only. It does not read screen text, messages, or content.</string>
+</resources>

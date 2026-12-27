@@ -1,0 +1,13 @@
+
+# Android generated files
+MindLoop/.gradle/
+MindLoop/build/
+MindLoop/app/build/
+MindLoop/local.properties
+MindLoop/.idea/
+
+# Ignore duplicate nested workflow
+MindLoop/.github/
+
+# Editor temporary files
+*.swp
